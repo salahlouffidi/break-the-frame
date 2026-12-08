@@ -2,7 +2,7 @@
 Functional Barcelona panorama prototype by Salah Eddine Louffidi (LOUFFI).
 
 ## Run locally
-Install Node.js 20.6 or newer. Download and extract the complete repository, open a terminal in its root, then run:
+Install Node.js 20.6 or newer, then run:
 
 ```sh
 git clone https://github.com/salahlouffidi/break-the-frame.git

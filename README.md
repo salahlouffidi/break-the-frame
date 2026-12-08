@@ -25,4 +25,4 @@ People are 2.5D photo/video billboards rather than reconstructed 3D humans. The 
 ## Source and licensing
 Application code: MIT, see LICENSE. Third party assets keep their own licenses; see THIRD_PARTY_NOTICES.md. `public/` contains the interface, panorama and vendor assets; `worker/` contains optional AI processing; `scripts/` contains build and checks; `server.mjs` is the dependency-free local server.
 
-Independent prototype; no Meta endorsement is claimed. Public review build: https://break-the-frame-louffi.cuddly-tapir-5574.chatgpt.site/ . Paid AI requests are disabled on the public build; use your own credentials locally for optional image preparation.
+Independent prototype; no Meta endorsement is claimed. Public review build: [Open the GitHub Pages demo](https://salahlouffidi.github.io/break-the-frame/). Paid AI requests are disabled on the public build; use your own credentials locally for optional image preparation.
